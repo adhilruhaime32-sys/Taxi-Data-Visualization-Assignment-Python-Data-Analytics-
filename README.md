@@ -1,2 +1,2 @@
 # Taxi-Data-Visualization-Assignment-Python-Data-Analytics-
-This project covers the full sequence for Python DA Assignment 2 – Data Visualization:
+This project covers the full sequence for Python DA Assignment 2 – Data Visualization:   Dataset Loading & Inspection: Load the built-in taxis dataset and inspect its structure, column types, and initial rowsData Cleaning & Missing Values: Audit missing values, drop rows missing critical analysis fields (pickup, fare, distance), and impute remaining numerical and categorical columnsMatplotlib / Pandas Visualizations: Build Line, Bar, Pie, Histogram, and Box plotsSeaborn Visualizations: Build Count, Scatter, Heatmap, Pair, and Violin plots
